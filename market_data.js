@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 직접 고치지 말고 update_data.py를 실행하세요.
 window.MARKET_DATA = {
-  "generatedAt": "2026-12-03T21:21",
+  "generatedAt": "2026-12-04T10:57",
   "macro": {
     "us10y": {
       "value": 5.07,
@@ -31,11 +31,11 @@ window.MARKET_DATA = {
       "prev": 13.53
     },
     "reserves_trillion": {
-      "value": 2.964,
-      "asOf": "2026-11-25",
+      "value": 2.905,
+      "asOf": "2026-12-02",
       "source": "FRED API WRESBAL",
-      "value_3m_ago": 2.925,
-      "prev": 2.98
+      "value_3m_ago": 2.895,
+      "prev": 2.964
     },
     "rrp_billion": {
       "value": 0.94,
@@ -52,11 +52,11 @@ window.MARKET_DATA = {
       "prev": 23414.3
     },
     "nasdaq": {
-      "value": 24689.01,
-      "asOf": "2026-12-02",
+      "value": 24773.02,
+      "asOf": "2026-12-03",
       "source": "FRED API NASDAQCOM",
-      "value_3m_ago": 26584.06,
-      "prev": 24800.05
+      "value_3m_ago": 26506.99,
+      "prev": 24689.01
     },
     "sp500": {
       "value": 7401.26,
@@ -74,17 +74,17 @@ window.MARKET_DATA = {
     },
     "iorb": {
       "value": 3.9,
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "source": "FRED API IORB",
       "value_3m_ago": 3.65,
       "prev": 3.9
     },
     "swap_lines_million": {
-      "value": 145.0,
-      "asOf": "2026-11-25",
+      "value": 118.0,
+      "asOf": "2026-12-02",
       "source": "FRED API SWPT",
-      "value_3m_ago": 121.0,
-      "prev": 146.0
+      "value_3m_ago": 132.0,
+      "prev": 145.0
     },
     "jp10y": {
       "value": 2.755,
@@ -94,30 +94,30 @@ window.MARKET_DATA = {
       "prev": 3.05
     },
     "usdkrw": {
-      "value": 1318.42,
-      "asOf": "2026-12-03",
-      "prev": 1327.48,
-      "value_3m_ago": 1345.06,
-      "sma200": 1434.26,
+      "value": 1322.8,
+      "asOf": "2026-12-04",
+      "prev": 1325.58,
+      "value_3m_ago": 1343.57,
+      "sma200": 1433.75,
       "source": "Yahoo KRW=X"
     },
     "move": {
-      "value": 92.75,
+      "value": 92.72,
       "asOf": "2026-12-03",
-      "chg_5d_pct": -4.91,
-      "chg_20d_pct": -7.23,
+      "chg_5d_pct": -4.94,
+      "chg_20d_pct": -7.25,
       "high_1y": 115.02,
       "max_60d": 113.6,
       "low_1y": 55.77,
       "source": "Yahoo ^MOVE (ICE BofA MOVE)"
     },
     "dxy": {
-      "value": 105.06,
-      "asOf": "2026-12-03",
-      "chg_5d_pct": 1.34,
-      "chg_20d_pct": 3.5,
-      "high_1y": 105.06,
-      "max_60d": 105.06,
+      "value": 105.26,
+      "asOf": "2026-12-04",
+      "chg_5d_pct": 1.2,
+      "chg_20d_pct": 3.65,
+      "high_1y": 105.26,
+      "max_60d": 105.26,
       "low_1y": 96.22,
       "source": "Yahoo DX-Y.NYB (달러인덱스)"
     },
@@ -132,13 +132,13 @@ window.MARKET_DATA = {
     }
   },
   "vix": {
-    "value": 18.39,
-    "asOf": "2026-12-03",
+    "value": 20.44,
+    "asOf": "2026-12-04",
     "peak_60d_close": 35.89,
     "peak_60d_date": "2026-11-20",
     "high52w_intraday": 40.03,
-    "chg_5d_pct": -31.38,
-    "chg_20d_pct": -34.74,
+    "chg_5d_pct": -14.15,
+    "chg_20d_pct": -20.28,
     "source": "Yahoo ^VIX (종가 기준)"
   },
   "stocks": {
@@ -164,14 +164,14 @@ window.MARKET_DATA = {
       "name": "State Street SPDR S&P 500 ETF Trust",
       "currency": "USD",
       "market": "US",
-      "price": 739.27,
+      "price": 739.18,
       "asOf": "2026-12-03",
       "sma200": 734.43,
       "sma240": 726.82,
       "sma365": 702.16,
       "high52w": 779.09,
-      "drawdown_from_high_pct": -5.11,
-      "ret_3m_pct": -4.38,
+      "drawdown_from_high_pct": -5.12,
+      "ret_3m_pct": -4.4,
       "bars": 1254
     },
     "NVDA": {
@@ -388,15 +388,15 @@ window.MARKET_DATA = {
       "name": "Samsung Electronics Co., Ltd.",
       "currency": "KRW",
       "market": "KR",
-      "price": 201000.0,
-      "asOf": "2026-12-02",
-      "sma200": 242518.25,
-      "sma240": 224495.21,
-      "sma365": 174806.85,
+      "price": 188800.0,
+      "asOf": "2026-12-04",
+      "sma200": 242842.25,
+      "sma240": 225217.71,
+      "sma365": 175549.04,
       "high52w": 362500.0,
-      "drawdown_from_high_pct": -44.55,
-      "ret_3m_pct": -24.81,
-      "bars": 1219
+      "drawdown_from_high_pct": -47.92,
+      "ret_3m_pct": -24.63,
+      "bars": 1220
     },
     "000660.KS": {
       "symbol": "000660.KS",
@@ -404,15 +404,15 @@ window.MARKET_DATA = {
       "name": "SK hynix Inc.",
       "currency": "KRW",
       "market": "KR",
-      "price": 1337000.0,
-      "asOf": "2026-12-02",
-      "sma200": 1540665.0,
-      "sma240": 1401116.67,
-      "sma365": 1046998.63,
+      "price": 1253000.0,
+      "asOf": "2026-12-04",
+      "sma200": 1544985.0,
+      "sma240": 1407104.17,
+      "sma365": 1052852.05,
       "high52w": 2919000.0,
-      "drawdown_from_high_pct": -54.2,
-      "ret_3m_pct": -22.88,
-      "bars": 1219
+      "drawdown_from_high_pct": -57.07,
+      "ret_3m_pct": -22.32,
+      "bars": 1220
     },
     "^KS11": {
       "symbol": "^KS11",
@@ -420,15 +420,15 @@ window.MARKET_DATA = {
       "name": "KOSPI Composite Index",
       "currency": "KRW",
       "market": "KR",
-      "price": 5518.27,
-      "asOf": "2026-12-02",
-      "sma200": 6517.01,
-      "sma240": 6194.76,
-      "sma365": 5254.36,
+      "price": 5241.55,
+      "asOf": "2026-12-04",
+      "sma200": 6518.87,
+      "sma240": 6205.1,
+      "sma365": 5268.15,
       "high52w": 9114.55,
-      "drawdown_from_high_pct": -39.46,
-      "ret_3m_pct": -21.57,
-      "bars": 1220
+      "drawdown_from_high_pct": -42.49,
+      "ret_3m_pct": -20.13,
+      "bars": 1221
     }
   },
   "rotation": {
@@ -454,14 +454,14 @@ window.MARKET_DATA = {
       "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "currency": "USD",
       "market": "US",
-      "price": 85.78,
+      "price": 85.82,
       "asOf": "2026-12-03",
       "sma200": 104.08,
       "sma240": 109.87,
       "sma365": 115.4,
       "high52w": 152.07,
-      "drawdown_from_high_pct": -43.59,
-      "ret_3m_pct": -14.38,
+      "drawdown_from_high_pct": -43.57,
+      "ret_3m_pct": -14.34,
       "bars": 1254
     }
   },

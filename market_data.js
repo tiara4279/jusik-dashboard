@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 직접 고치지 말고 update_data.py를 실행하세요.
 window.MARKET_DATA = {
-  "generatedAt": "2026-12-25T02:11",
+  "generatedAt": "2026-12-26T02:03",
   "macro": {
     "us10y": {
       "value": 5.02,
@@ -52,11 +52,11 @@ window.MARKET_DATA = {
       "prev": 23532.1
     },
     "nasdaq": {
-      "value": 25028.96,
-      "asOf": "2026-12-23",
+      "value": 25187.15,
+      "asOf": "2026-12-24",
       "source": "FRED API NASDAQCOM",
-      "value_3m_ago": 26939.37,
-      "prev": 24745.98
+      "value_3m_ago": 27068.72,
+      "prev": 25028.96
     },
     "sp500": {
       "value": 7378.44,
@@ -94,17 +94,17 @@ window.MARKET_DATA = {
       "prev": 2.755
     },
     "usdkrw": {
-      "value": 1333.06,
-      "asOf": "2026-12-25",
-      "prev": 1336.25,
-      "value_3m_ago": 1359.56,
-      "sma200": 1422.69,
+      "value": 1332.78,
+      "asOf": "2026-12-24",
+      "prev": 1336.33,
+      "value_3m_ago": 1354.51,
+      "sma200": 1423.47,
       "source": "Yahoo KRW=X"
     },
     "move": {
       "value": 82.73,
       "asOf": "2026-12-24",
-      "chg_5d_pct": -5.81,
+      "chg_5d_pct": -5.82,
       "chg_20d_pct": -15.18,
       "high_1y": 115.02,
       "max_60d": 113.6,
@@ -149,14 +149,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 680.84,
-      "asOf": "2026-12-23",
-      "sma200": 688.19,
-      "sma240": 675.69,
-      "sma365": 648.85,
+      "asOf": "2026-12-24",
+      "sma200": 688.55,
+      "sma240": 675.91,
+      "sma365": 649.19,
       "high52w": 759.66,
       "drawdown_from_high_pct": -10.38,
-      "ret_3m_pct": -8.61,
-      "bars": 1254
+      "ret_3m_pct": -8.55,
+      "bars": 1255
     },
     "SPY": {
       "symbol": "SPY",
@@ -165,14 +165,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 740.23,
-      "asOf": "2026-12-23",
-      "sma200": 736.72,
-      "sma240": 728.5,
-      "sma365": 705.91,
+      "asOf": "2026-12-24",
+      "sma200": 737.04,
+      "sma240": 728.69,
+      "sma365": 706.23,
       "high52w": 779.09,
       "drawdown_from_high_pct": -4.99,
-      "ret_3m_pct": -4.27,
-      "bars": 1254
+      "ret_3m_pct": -4.03,
+      "bars": 1255
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -181,14 +181,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 141.83,
-      "asOf": "2026-12-23",
-      "sma200": 198.29,
-      "sma240": 196.13,
-      "sma365": 191.29,
+      "asOf": "2026-12-24",
+      "sma200": 198.07,
+      "sma240": 195.95,
+      "sma365": 191.21,
       "high52w": 239.24,
       "drawdown_from_high_pct": -40.72,
-      "ret_3m_pct": -37.3,
-      "bars": 1254
+      "ret_3m_pct": -36.98,
+      "bars": 1255
     },
     "TSM": {
       "symbol": "TSM",
@@ -197,14 +197,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 348.11,
-      "asOf": "2026-12-23",
-      "sma200": 401.96,
-      "sma240": 393.3,
-      "sma365": 352.55,
+      "asOf": "2026-12-24",
+      "sma200": 401.92,
+      "sma240": 393.37,
+      "sma365": 352.85,
       "high52w": 485.8,
       "drawdown_from_high_pct": -28.34,
-      "ret_3m_pct": -22.45,
-      "bars": 1254
+      "ret_3m_pct": -22.75,
+      "bars": 1255
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -213,14 +213,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 466.63,
-      "asOf": "2026-12-23",
-      "sma200": 450.16,
-      "sma240": 445.62,
-      "sma365": 465.88,
+      "asOf": "2026-12-24",
+      "sma200": 450.47,
+      "sma240": 445.58,
+      "sma365": 465.77,
       "high52w": 555.8,
       "drawdown_from_high_pct": -16.04,
-      "ret_3m_pct": -7.58,
-      "bars": 1254
+      "ret_3m_pct": -9.6,
+      "bars": 1255
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -229,14 +229,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 292.91,
-      "asOf": "2026-12-23",
-      "sma200": 333.98,
-      "sma240": 331.64,
-      "sma365": 305.77,
+      "asOf": "2026-12-24",
+      "sma200": 333.9,
+      "sma240": 331.48,
+      "sma365": 306.08,
       "high52w": 402.62,
       "drawdown_from_high_pct": -27.25,
-      "ret_3m_pct": -15.46,
-      "bars": 1254
+      "ret_3m_pct": -14.83,
+      "bars": 1255
     },
     "IONQ": {
       "symbol": "IONQ",
@@ -245,14 +245,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 31.02,
-      "asOf": "2026-12-23",
-      "sma200": 40.35,
-      "sma240": 40.18,
-      "sma365": 44.22,
+      "asOf": "2026-12-24",
+      "sma200": 40.33,
+      "sma240": 40.09,
+      "sma365": 44.19,
       "high52w": 72.07,
       "drawdown_from_high_pct": -56.96,
-      "ret_3m_pct": -30.61,
-      "bars": 1254
+      "ret_3m_pct": -31.79,
+      "bars": 1255
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -261,14 +261,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 398.38,
-      "asOf": "2026-12-23",
-      "sma200": 369.09,
-      "sma240": 362.79,
-      "sma365": 353.94,
+      "asOf": "2026-12-24",
+      "sma200": 369.38,
+      "sma240": 362.98,
+      "sma365": 354.26,
       "high52w": 481.57,
       "drawdown_from_high_pct": -17.27,
-      "ret_3m_pct": 14.07,
-      "bars": 1254
+      "ret_3m_pct": 12.92,
+      "bars": 1255
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -277,14 +277,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 208.16,
-      "asOf": "2026-12-23",
-      "sma200": 158.64,
-      "sma240": 157.2,
-      "sma365": 162.99,
+      "asOf": "2026-12-24",
+      "sma200": 158.92,
+      "sma240": 157.32,
+      "sma365": 163.15,
       "high52w": 209.05,
       "drawdown_from_high_pct": -0.43,
-      "ret_3m_pct": 7.91,
-      "bars": 1254
+      "ret_3m_pct": 9.75,
+      "bars": 1255
     },
     "CRWD": {
       "symbol": "CRWD",
@@ -293,14 +293,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 259.64,
-      "asOf": "2026-12-23",
-      "sma200": 191.46,
-      "sma240": 177.15,
-      "sma365": 157.58,
+      "asOf": "2026-12-24",
+      "sma200": 192.21,
+      "sma240": 177.75,
+      "sma365": 157.97,
       "high52w": 278.86,
       "drawdown_from_high_pct": -6.89,
-      "ret_3m_pct": -1.0,
-      "bars": 1254
+      "ret_3m_pct": 2.98,
+      "bars": 1255
     },
     "GEV": {
       "symbol": "GEV",
@@ -309,14 +309,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 813.74,
-      "asOf": "2026-12-23",
-      "sma200": 944.35,
-      "sma240": 915.11,
-      "sma365": 812.56,
+      "asOf": "2026-12-24",
+      "sma200": 944.18,
+      "sma240": 915.83,
+      "sma365": 813.25,
       "high52w": 1174.86,
       "drawdown_from_high_pct": -30.74,
-      "ret_3m_pct": -14.69,
-      "bars": 689
+      "ret_3m_pct": -15.03,
+      "bars": 690
     },
     "V": {
       "symbol": "V",
@@ -325,14 +325,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 447.41,
-      "asOf": "2026-12-23",
-      "sma200": 361.17,
-      "sma240": 354.9,
-      "sma365": 350.84,
-      "high52w": 440.76,
-      "drawdown_from_high_pct": 1.51,
-      "ret_3m_pct": 19.78,
-      "bars": 1254
+      "asOf": "2026-12-24",
+      "sma200": 361.86,
+      "sma240": 355.33,
+      "sma365": 351.11,
+      "high52w": 447.41,
+      "drawdown_from_high_pct": -0.0,
+      "ret_3m_pct": 21.78,
+      "bars": 1255
     },
     "MA": {
       "symbol": "MA",
@@ -341,14 +341,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 685.49,
-      "asOf": "2026-12-23",
-      "sma200": 559.56,
-      "sma240": 554.67,
-      "sma365": 559.03,
-      "high52w": 677.43,
-      "drawdown_from_high_pct": 1.19,
-      "ret_3m_pct": 18.95,
-      "bars": 1254
+      "asOf": "2026-12-24",
+      "sma200": 560.47,
+      "sma240": 555.17,
+      "sma365": 559.4,
+      "high52w": 685.49,
+      "drawdown_from_high_pct": 0.0,
+      "ret_3m_pct": 20.76,
+      "bars": 1255
     },
     "KO": {
       "symbol": "KO",
@@ -357,14 +357,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 94.07,
-      "asOf": "2026-12-23",
-      "sma200": 85.63,
-      "sma240": 84.1,
-      "sma365": 78.98,
+      "asOf": "2026-12-24",
+      "sma200": 85.71,
+      "sma240": 84.19,
+      "sma365": 79.05,
       "high52w": 99.48,
       "drawdown_from_high_pct": -5.44,
-      "ret_3m_pct": 6.23,
-      "bars": 1254
+      "ret_3m_pct": 7.13,
+      "bars": 1255
     },
     "PG": {
       "symbol": "PG",
@@ -373,14 +373,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 176.49,
-      "asOf": "2026-12-23",
-      "sma200": 151.78,
-      "sma240": 152.33,
-      "sma365": 151.8,
+      "asOf": "2026-12-24",
+      "sma200": 151.89,
+      "sma240": 152.47,
+      "sma365": 151.87,
       "high52w": 177.08,
       "drawdown_from_high_pct": -0.33,
-      "ret_3m_pct": 20.22,
-      "bars": 1254
+      "ret_3m_pct": 20.69,
+      "bars": 1255
     },
     "005930.KS": {
       "symbol": "005930.KS",
@@ -421,14 +421,14 @@ window.MARKET_DATA = {
       "currency": "KRW",
       "market": "KR",
       "price": 5246.43,
-      "asOf": "2026-12-23",
-      "sma200": 6483.34,
-      "sma240": 6263.71,
-      "sma365": 5346.09,
+      "asOf": "2026-12-24",
+      "sma200": 6481.65,
+      "sma240": 6267.61,
+      "sma365": 5352.05,
       "high52w": 9114.55,
       "drawdown_from_high_pct": -42.44,
-      "ret_3m_pct": -25.46,
-      "bars": 1220
+      "ret_3m_pct": -25.24,
+      "bars": 1221
     }
   },
   "rotation": {
@@ -439,14 +439,14 @@ window.MARKET_DATA = {
       "currency": "USD",
       "market": "US",
       "price": 89.01,
-      "asOf": "2026-12-23",
-      "sma200": 85.28,
-      "sma240": 85.36,
-      "sma365": 83.25,
+      "asOf": "2026-12-24",
+      "sma200": 85.3,
+      "sma240": 85.4,
+      "sma365": 83.27,
       "high52w": 92.68,
       "drawdown_from_high_pct": -3.96,
-      "ret_3m_pct": 8.16,
-      "bars": 1254
+      "ret_3m_pct": 8.47,
+      "bars": 1255
     },
     "luxury": {
       "symbol": "LVMUY",
@@ -454,14 +454,14 @@ window.MARKET_DATA = {
       "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "currency": "USD",
       "market": "US",
-      "price": 80.51,
+      "price": 80.66,
       "asOf": "2026-12-24",
       "sma200": 100.92,
       "sma240": 105.6,
       "sma365": 114.2,
       "high52w": 152.07,
-      "drawdown_from_high_pct": -47.06,
-      "ret_3m_pct": -11.62,
+      "drawdown_from_high_pct": -46.96,
+      "ret_3m_pct": -11.46,
       "bars": 1255
     }
   },

@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-29T04:07",
+  "generatedAt": "2026-12-30T02:27",
   "macro": {
     "us10y": {
       "value": 5.04,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "FRED API DGS10",
-      "value_3m_ago": 5.17,
-      "prev": 5.03
+      "value_3m_ago": 5.26,
+      "prev": 5.04
     },
     "effr": {
       "value": 4.14,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "FRED API EFFR",
       "value_3m_ago": 3.88,
       "prev": 4.14
     },
     "hy_oas": {
-      "value": 3.53,
-      "asOf": "2026-12-24",
+      "value": 3.52,
+      "asOf": "2026-12-28",
       "source": "FRED API BAMLH0A0HYM2",
-      "value_3m_ago": 2.93,
-      "prev": 3.55
+      "value_3m_ago": 3.08,
+      "prev": 3.53
     },
     "ccc_oas": {
-      "value": 13.36,
-      "asOf": "2026-12-24",
+      "value": 13.39,
+      "asOf": "2026-12-28",
       "source": "FRED API BAMLH0A3HYC",
-      "value_3m_ago": 11.28,
-      "prev": 13.32
+      "value_3m_ago": 11.57,
+      "prev": 13.36
     },
     "reserves_trillion": {
       "value": 2.95,
@@ -37,10 +37,10 @@
       "prev": 2.996
     },
     "rrp_billion": {
-      "value": 0.85,
-      "asOf": "2026-12-28",
+      "value": 0.725,
+      "asOf": "2026-12-29",
       "source": "FRED API RRPONTSYD",
-      "value_3m_ago": 11.446,
+      "value_3m_ago": 11.539,
       "prev": 0.85
     },
     "m2_billion": {
@@ -51,29 +51,29 @@
       "prev": 23532.1
     },
     "nasdaq": {
-      "value": 25187.15,
-      "asOf": "2026-12-24",
+      "value": 25090.63,
+      "asOf": "2026-12-28",
       "source": "FRED API NASDAQCOM",
-      "value_3m_ago": 27068.72,
-      "prev": 25028.96
+      "value_3m_ago": 26797.54,
+      "prev": 25187.15
     },
     "sp500": {
-      "value": 7430.93,
-      "asOf": "2026-12-24",
+      "value": 7418.97,
+      "asOf": "2026-12-28",
       "source": "FRED API SP500",
-      "value_3m_ago": 7743.41,
-      "prev": 7378.44
+      "value_3m_ago": 7670.84,
+      "prev": 7430.93
     },
     "sofr": {
       "value": 4.22,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "FRED API SOFR",
-      "value_3m_ago": 3.9,
-      "prev": 4.19
+      "value_3m_ago": 3.88,
+      "prev": 4.22
     },
     "iorb": {
       "value": 4.15,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "source": "FRED API IORB",
       "value_3m_ago": 3.9,
       "prev": 4.15
@@ -93,30 +93,30 @@
       "prev": 2.755
     },
     "usdkrw": {
-      "value": 1332.78,
-      "asOf": "2026-12-29",
-      "prev": 1333.25,
-      "value_3m_ago": 1350.5,
-      "sma200": 1421.83,
+      "value": 1336.11,
+      "asOf": "2026-12-30",
+      "prev": 1337.14,
+      "value_3m_ago": 1356.84,
+      "sma200": 1421.11,
       "source": "Yahoo KRW=X"
     },
     "move": {
-      "value": 88.69,
-      "asOf": "2026-12-28",
-      "chg_5d_pct": 1.89,
-      "chg_20d_pct": -6.94,
+      "value": 89.14,
+      "asOf": "2026-12-29",
+      "chg_5d_pct": 2.54,
+      "chg_20d_pct": -5.54,
       "high_1y": 115.02,
       "max_60d": 113.6,
       "low_1y": 55.77,
       "source": "Yahoo ^MOVE (ICE BofA MOVE)"
     },
     "dxy": {
-      "value": 106.46,
-      "asOf": "2026-12-28",
-      "chg_5d_pct": 0.28,
-      "chg_20d_pct": 1.98,
-      "high_1y": 106.62,
-      "max_60d": 106.62,
+      "value": 106.76,
+      "asOf": "2026-12-29",
+      "chg_5d_pct": 0.57,
+      "chg_20d_pct": 2.27,
+      "high_1y": 106.76,
+      "max_60d": 106.76,
       "low_1y": 96.22,
       "source": "Yahoo DX-Y.NYB (달러인덱스)"
     },
@@ -131,13 +131,13 @@
     }
   },
   "vix": {
-    "value": 15.43,
-    "asOf": "2026-12-28",
+    "value": 15.55,
+    "asOf": "2026-12-29",
     "peak_60d_close": 35.89,
     "peak_60d_date": "2026-11-20",
     "high52w_intraday": 40.03,
-    "chg_5d_pct": -11.27,
-    "chg_20d_pct": -35.2,
+    "chg_5d_pct": -8.53,
+    "chg_20d_pct": -29.19,
     "source": "Yahoo ^VIX (종가 기준)"
   },
   "stocks": {
@@ -147,15 +147,15 @@
       "name": "Invesco QQQ Trust",
       "currency": "USD",
       "market": "US",
-      "price": 678.67,
+      "price": 674.72,
       "asOf": "2026-12-28",
       "sma200": 688.96,
       "sma240": 676.13,
       "sma365": 649.53,
       "high52w": 759.66,
-      "drawdown_from_high_pct": -10.66,
+      "drawdown_from_high_pct": -11.18,
       "ret_3m_pct": -7.86,
-      "bars": 1254
+      "bars": 1253
     },
     "SPY": {
       "symbol": "SPY",
@@ -163,15 +163,15 @@
       "name": "State Street SPDR S&P 500 ETF Trust",
       "currency": "USD",
       "market": "US",
-      "price": 738.58,
+      "price": 736.27,
       "asOf": "2026-12-28",
       "sma200": 737.4,
       "sma240": 728.88,
       "sma365": 706.54,
       "high52w": 779.09,
-      "drawdown_from_high_pct": -5.2,
+      "drawdown_from_high_pct": -5.5,
       "ret_3m_pct": -3.53,
-      "bars": 1254
+      "bars": 1253
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -179,15 +179,15 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "market": "US",
-      "price": 141.85,
+      "price": 140.11,
       "asOf": "2026-12-28",
       "sma200": 197.86,
       "sma240": 195.77,
       "sma365": 191.13,
       "high52w": 239.24,
-      "drawdown_from_high_pct": -40.71,
+      "drawdown_from_high_pct": -41.44,
       "ret_3m_pct": -38.02,
-      "bars": 1254
+      "bars": 1253
     },
     "TSM": {
       "symbol": "TSM",
@@ -195,15 +195,15 @@
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "currency": "USD",
       "market": "US",
-      "price": 348.03,
+      "price": 342.59,
       "asOf": "2026-12-28",
       "sma200": 401.98,
       "sma240": 393.44,
       "sma365": 353.16,
       "high52w": 485.8,
-      "drawdown_from_high_pct": -28.36,
+      "drawdown_from_high_pct": -29.48,
       "ret_3m_pct": -23.15,
-      "bars": 1254
+      "bars": 1253
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -211,15 +211,15 @@
       "name": "Microsoft Corporation",
       "currency": "USD",
       "market": "US",
-      "price": 463.73,
+      "price": 461.84,
       "asOf": "2026-12-28",
       "sma200": 450.78,
       "sma240": 445.55,
       "sma365": 465.66,
       "high52w": 555.8,
-      "drawdown_from_high_pct": -16.57,
+      "drawdown_from_high_pct": -16.91,
       "ret_3m_pct": -8.93,
-      "bars": 1254
+      "bars": 1253
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -227,15 +227,15 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "market": "US",
-      "price": 290.16,
+      "price": 285.55,
       "asOf": "2026-12-28",
       "sma200": 333.83,
       "sma240": 331.29,
       "sma365": 306.37,
       "high52w": 402.62,
-      "drawdown_from_high_pct": -27.93,
+      "drawdown_from_high_pct": -29.08,
       "ret_3m_pct": -15.34,
-      "bars": 1254
+      "bars": 1253
     },
     "IONQ": {
       "symbol": "IONQ",
@@ -243,15 +243,15 @@
       "name": "IonQ, Inc.",
       "currency": "USD",
       "market": "US",
-      "price": 29.57,
+      "price": 32.05,
       "asOf": "2026-12-28",
       "sma200": 40.31,
       "sma240": 40.01,
       "sma365": 44.15,
       "high52w": 72.07,
-      "drawdown_from_high_pct": -58.97,
+      "drawdown_from_high_pct": -55.53,
       "ret_3m_pct": -33.67,
-      "bars": 1254
+      "bars": 1253
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -259,15 +259,15 @@
       "name": "Broadcom Inc.",
       "currency": "USD",
       "market": "US",
-      "price": 404.12,
+      "price": 397.98,
       "asOf": "2026-12-28",
       "sma200": 369.72,
       "sma240": 363.19,
       "sma365": 354.6,
       "high52w": 481.57,
-      "drawdown_from_high_pct": -16.08,
+      "drawdown_from_high_pct": -17.36,
       "ret_3m_pct": 15.6,
-      "bars": 1254
+      "bars": 1253
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -275,15 +275,15 @@
       "name": "Palantir Technologies Inc.",
       "currency": "USD",
       "market": "US",
-      "price": 206.82,
+      "price": 208.53,
       "asOf": "2026-12-28",
       "sma200": 159.18,
       "sma240": 157.44,
       "sma365": 163.31,
       "high52w": 209.05,
-      "drawdown_from_high_pct": -1.07,
+      "drawdown_from_high_pct": -0.25,
       "ret_3m_pct": 10.32,
-      "bars": 1254
+      "bars": 1253
     },
     "CRWD": {
       "symbol": "CRWD",
@@ -291,15 +291,15 @@
       "name": "CrowdStrike Holdings, Inc.",
       "currency": "USD",
       "market": "US",
-      "price": 259.28,
+      "price": 263.13,
       "asOf": "2026-12-28",
       "sma200": 192.95,
       "sma240": 178.34,
       "sma365": 158.36,
       "high52w": 278.86,
-      "drawdown_from_high_pct": -7.02,
+      "drawdown_from_high_pct": -5.64,
       "ret_3m_pct": 0.01,
-      "bars": 1254
+      "bars": 1253
     },
     "GEV": {
       "symbol": "GEV",
@@ -307,13 +307,13 @@
       "name": "GE Vernova Inc.",
       "currency": "USD",
       "market": "US",
-      "price": 816.09,
+      "price": 809.29,
       "asOf": "2026-12-28",
       "sma200": 944.1,
       "sma240": 916.52,
       "sma365": 813.95,
       "high52w": 1174.86,
-      "drawdown_from_high_pct": -30.54,
+      "drawdown_from_high_pct": -31.12,
       "ret_3m_pct": -14.07,
       "bars": 691
     },
@@ -323,15 +323,15 @@
       "name": "Visa Inc.",
       "currency": "USD",
       "market": "US",
-      "price": 447.08,
+      "price": 446.89,
       "asOf": "2026-12-28",
       "sma200": 362.57,
       "sma240": 355.83,
       "sma365": 351.38,
       "high52w": 447.41,
-      "drawdown_from_high_pct": -0.07,
+      "drawdown_from_high_pct": -0.12,
       "ret_3m_pct": 21.58,
-      "bars": 1254
+      "bars": 1253
     },
     "MA": {
       "symbol": "MA",
@@ -339,15 +339,15 @@
       "name": "Mastercard Incorporated",
       "currency": "USD",
       "market": "US",
-      "price": 682.01,
+      "price": 683.18,
       "asOf": "2026-12-28",
       "sma200": 561.39,
       "sma240": 555.74,
       "sma365": 559.74,
       "high52w": 685.49,
-      "drawdown_from_high_pct": -0.51,
+      "drawdown_from_high_pct": -0.34,
       "ret_3m_pct": 20.02,
-      "bars": 1254
+      "bars": 1253
     },
     "KO": {
       "symbol": "KO",
@@ -355,15 +355,15 @@
       "name": "The Coca-Cola Company",
       "currency": "USD",
       "market": "US",
-      "price": 94.86,
+      "price": 94.7,
       "asOf": "2026-12-28",
       "sma200": 85.8,
       "sma240": 84.29,
       "sma365": 79.12,
       "high52w": 99.48,
-      "drawdown_from_high_pct": -4.64,
+      "drawdown_from_high_pct": -4.8,
       "ret_3m_pct": 8.81,
-      "bars": 1254
+      "bars": 1253
     },
     "PG": {
       "symbol": "PG",
@@ -371,15 +371,15 @@
       "name": "The Procter & Gamble Company",
       "currency": "USD",
       "market": "US",
-      "price": 175.35,
+      "price": 175.31,
       "asOf": "2026-12-28",
       "sma200": 152.02,
       "sma240": 152.6,
       "sma365": 151.93,
       "high52w": 177.08,
-      "drawdown_from_high_pct": -0.98,
+      "drawdown_from_high_pct": -1.0,
       "ret_3m_pct": 17.66,
-      "bars": 1254
+      "bars": 1253
     },
     "005930.KS": {
       "symbol": "005930.KS",
@@ -387,14 +387,14 @@
       "name": "Samsung Electronics Co., Ltd.",
       "currency": "KRW",
       "market": "KR",
-      "price": 180600.0,
-      "asOf": "2026-12-29",
-      "sma200": 242138.25,
-      "sma240": 229566.46,
-      "sma365": 180844.38,
+      "price": 175800.0,
+      "asOf": "2026-12-30",
+      "sma200": 242080.25,
+      "sma240": 229713.54,
+      "sma365": 181160.82,
       "high52w": 362500.0,
-      "drawdown_from_high_pct": -50.18,
-      "ret_3m_pct": -33.11,
+      "drawdown_from_high_pct": -51.5,
+      "ret_3m_pct": -35.49,
       "bars": 1219
     },
     "000660.KS": {
@@ -403,14 +403,14 @@
       "name": "SK hynix Inc.",
       "currency": "KRW",
       "market": "KR",
-      "price": 1168000.0,
-      "asOf": "2026-12-29",
-      "sma200": 1566250.0,
-      "sma240": 1447154.17,
-      "sma365": 1094102.74,
+      "price": 1115000.0,
+      "asOf": "2026-12-30",
+      "sma200": 1567080.0,
+      "sma240": 1448662.5,
+      "sma365": 1096363.01,
       "high52w": 2919000.0,
-      "drawdown_from_high_pct": -59.99,
-      "ret_3m_pct": -33.94,
+      "drawdown_from_high_pct": -61.8,
+      "ret_3m_pct": -36.83,
       "bars": 1219
     },
     "^KS11": {
@@ -419,15 +419,15 @@
       "name": "KOSPI Composite Index",
       "currency": "KRW",
       "market": "KR",
-      "price": 5219.5,
-      "asOf": "2026-12-29",
-      "sma200": 6479.26,
-      "sma240": 6273.34,
-      "sma365": 5363.54,
+      "price": 5155.95,
+      "asOf": "2026-12-30",
+      "sma200": 6478.94,
+      "sma240": 6273.08,
+      "sma365": 5363.37,
       "high52w": 9114.55,
-      "drawdown_from_high_pct": -42.73,
-      "ret_3m_pct": -24.24,
-      "bars": 1220
+      "drawdown_from_high_pct": -43.43,
+      "ret_3m_pct": -25.16,
+      "bars": 1219
     }
   },
   "rotation": {
@@ -437,15 +437,15 @@
       "name": "State Street Consumer Staples Select Sector SPDR ETF",
       "currency": "USD",
       "market": "US",
-      "price": 89.29,
+      "price": 89.24,
       "asOf": "2026-12-28",
       "sma200": 85.33,
       "sma240": 85.43,
       "sma365": 83.3,
       "high52w": 92.68,
-      "drawdown_from_high_pct": -3.66,
+      "drawdown_from_high_pct": -3.71,
       "ret_3m_pct": 8.52,
-      "bars": 1254
+      "bars": 1253
     },
     "luxury": {
       "symbol": "LVMUY",
@@ -453,14 +453,14 @@
       "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "currency": "USD",
       "market": "US",
-      "price": 80.12,
-      "asOf": "2026-12-28",
-      "sma200": 100.75,
-      "sma240": 105.31,
-      "sma365": 114.11,
+      "price": 78.84,
+      "asOf": "2026-12-29",
+      "sma200": 100.61,
+      "sma240": 105.02,
+      "sma365": 114.03,
       "high52w": 152.07,
-      "drawdown_from_high_pct": -47.31,
-      "ret_3m_pct": -11.92,
+      "drawdown_from_high_pct": -48.16,
+      "ret_3m_pct": -12.09,
       "bars": 1254
     }
   },
